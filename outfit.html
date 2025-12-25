@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Outfit Decision</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="page">
+    <div class="container">
+        <h2>What to Wear? 👕</h2>
+
+        <div class="toggle-container">
+            <button id="dayBtn" class="toggle-btn active" onclick="selectOutfitTiming('day')">
+                Day-Time ☀️
+            </button>
+            <button id="nightBtn" class="toggle-btn" onclick="selectOutfitTiming('night')">
+                Night-Time 🌃
+            </button>
+        </div>
+
+        <input id="eventInput" placeholder="Event (Wedding, Gym...)">
+        <input id="outfitInput" placeholder="Your options (Suit, Hoodie...)">
+
+        <button onclick="smartOutfitDecision()">Decide</button>
+
+        <div id="outfitResult" class="result"></div>
+
+        <div class="nav">
+            <a href="index.html">← Back</a>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

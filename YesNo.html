@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Yes or No</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="page">
+    <div class="container">
+        <h2>Yes or No? ❓</h2>
+
+        <input id="yesnoInput" placeholder="Ask your question...">
+
+        <div class="wheel-wrapper">
+            <div class="pointer">▼</div>
+            <div id="wheel" class="wheel">
+                <div class="segment yes">YES</div>
+                <div class="segment no">NO</div>
+            </div>
+        </div>
+
+        <button onclick="spinWheel()">Spin Wheel</button>
+
+        <div id="yesnoResult" class="result"></div>
+
+        <div class="nav">
+            <a href="index.html">← Back</a>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
